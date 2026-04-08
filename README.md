@@ -1,6 +1,6 @@
 # Yii Framework
 
-<img src="https://github.com/PHP-Sources/.github/raw/main/logos/yii framework .webp" width="48" height="48" alt="Yii Framework">
+<img src="https://github.com/PHP-Sources/.github/raw/main/logos/yii framework.webp" width="48" height="48" alt="Yii Framework">
 
 **Yii Framework 2.0.54** – Le framework PHP open source professionnel, rapide et sécurisé pour développer des applications web complexes.
 
